@@ -1,0 +1,44 @@
+<!doctype html>
+<html dir="rtl" lang="ar">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>سيرا | إدارة الأسعار</title>
+  <link rel="icon" href="images/flower.svg">
+  <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="admin.css">
+  <script defer src="catalog.js"></script><script defer src="admin.js"></script>
+</head>
+<body>
+<div class="dashboard">
+ <div class="admin-header"><a id="home" href="./"></a><a class="pill" href="./" target="_blank" rel="noopener">معاينة المتجر</a></div>
+ <main>
+  <div class="admin-intro"><h1>إدارة الأسعار</h1><p>جميع الأسعار بالجنيه المصري. كل حجم ورائحة لهما سعر مستقل.</p></div>
+  <div class="mode">
+   <label><input type="checkbox" id="demo" checked disabled><span>عرض الأسعار كتجربة</span></label>
+   <p id="hint">اترك هذا الخيار مفعّلًا حتى تنتهي من مراجعة جميع الأسعار وتصبح جاهزة للعملاء.</p>
+  </div>
+  <div class="search"><input id="search" type="search" placeholder="ابحث باسم المنتج أو المجموعة" aria-label="البحث عن منتج">
+   <select id="group" aria-label="فلترة المنتجات"><option value="">كل المنتجات</option></select>
+   <button id="reset" disabled>تراجع عن التعديلات</button>
+  </div>
+  <div id="rows" aria-busy="true">جارٍ تحميل الأسعار…</div>
+  <div id="empty" hidden>لا توجد منتجات مطابقة.</div>
+  <section id="publish" hidden>
+   <h2>حفظ الأسعار في GitHub</h2>
+   <p>هذه نسخة ثابتة. انسخ الأسعار المعدّلة وافتح ملف الأسعار في المستودع، ثم استبدل محتواه واحفظ التغيير من حسابك المخوّل. بعد إعادة نشر الموقع ستظهر الأسعار الجديدة للزوار.</p>
+   <div class="buttons"><button class="pill" id="copy">نسخ الأسعار</button><a class="pill" target="_blank" rel="noopener" href="https://github.com/altaqawy/sera-cosmetics/edit/main/prices.json">تعديل الملف في GitHub</a></div>
+  </section>
+  <div class="actions">
+    <div id="feedback" role="status" aria-live="polite"></div>
+    <div class="buttons">
+     <button class="pill" id="export" disabled>تنزيل ملف الأسعار</button>
+     <form id="save" hidden>
+       <input type="password" autocomplete="current-password" id="password" required placeholder="كلمة مرور الإدارة" aria-label="كلمة مرور الإدارة">
+       <button class="pill dark" id="save-button" disabled>حفظ التغييرات</button>
+     </form>
+    </div>
+  </div>
+ </main>
+</div>
+</body>
+</html>

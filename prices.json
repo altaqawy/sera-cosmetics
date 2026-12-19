@@ -1,0 +1,17 @@
+{
+  "demo": true,
+  "prices": {
+    "flora-mist": 275,
+    "lumera-mist": 275,
+    "velia-mist": 275,
+    "lumera-hair": 195,
+    "velia-shampoo": 225,
+    "lumera-shampoo": 225,
+    "flora-gel": 165,
+    "lumera-gel": 165,
+    "velia-gel": 165,
+    "deodorant": 135,
+    "balm": 95,
+    "lumera-box": 850
+  }
+}
